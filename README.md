@@ -7,9 +7,9 @@ Je découvre au passage le format `Markdown` qui est souvent utilisé pour rédi
 =======
 Ce format n’est **pas une obligation**, mais il offre les **avantages** suivants : 
 <<<<<<< HEAD
-- *Open-source et gratuit*5555555555555555
+- *Open-source et gratuit*5555555555555555 non payant
 =======
-- *Open-source et gratuit non payant*
+- *Open-source et gratuit*
 >>>>>>> 0c9b9d25f4d037e47e356c8462c160a3ccedb9ac
 - *Simple à écrire* : quelques caractères suffisent pour mettre en forme le texte.
 - *Lisible en texte brut* : le contenu reste compréhensible sans logiciel spécialisé.
